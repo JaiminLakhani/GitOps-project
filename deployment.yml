@@ -19,7 +19,7 @@ spec:
     spec:
       containers:
       - name: tictactoe
-        image: nirbhaisingh/tictactoe-cpu
+        image: jaimin24/tictactoe-app
         ports:
         - containerPort: 80
         readinessProbe:
